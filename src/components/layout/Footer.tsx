@@ -14,7 +14,7 @@ function Footer() {
               FORGE<span className="text-[#C6FF4D]">.</span>
             </a>
 
-            <p className="mt-5 max-w-sm text-sm leading-7 text-[#A1A1A1]">
+            <p className="mt-5 max-w-sm text-sm leading-7 text-[#BDBDBD]">
               BUILT BY DISCIPLINE. DEFINED BY RESULTS.
               <br />
               A sample fitness website concept for gyms and personal trainers.
@@ -34,7 +34,7 @@ function Footer() {
               EXPLORE
             </h4>
 
-            <ul className="space-y-4 text-sm text-[#A1A1A1]">
+            <ul className="space-y-4 text-sm text-[#BDBDBD]">
               <li><a href="#home" className="transition hover:text-[#C6FF4D]">Home</a></li>
               <li><a href="#about" className="transition hover:text-[#C6FF4D]">About</a></li>
               <li><a href="#programs" className="transition hover:text-[#C6FF4D]">Programs</a></li>
@@ -48,7 +48,7 @@ function Footer() {
               CONTACT
             </h4>
 
-            <ul className="space-y-4 text-sm text-[#A1A1A1]">
+            <ul className="space-y-4 text-sm text-[#BDBDBD]">
               <li>
                 <a
                   href="#contact"
@@ -69,7 +69,7 @@ function Footer() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col justify-between gap-4 border-t border-white/10 pt-7 text-xs text-[#777777] md:flex-row">
+        <div className="mt-14 flex flex-col justify-between gap-4 border-t border-white/10 pt-7 text-xs text-[#BDBDBD] md:flex-row">
           <p>© {new Date().getFullYear()} FORGE FITNESS. ALL RIGHTS RESERVED.</p>
           <p>DEMO WEBSITE · CUSTOMIZABLE FOR CLIENTS</p>
         </div>
