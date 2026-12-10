@@ -50,25 +50,25 @@ function Hero() {
             </a>
           </div>
 
-          <div className="mt-16 flex gap-10 border-t border-white/10 pt-8">
-            <div>
-              <p className="font-heading text-3xl font-bold text-[#F5F5F0]">
-                500<span className="text-[#C6FF4D]">+</span>
-              </p>
-              <p className="mt-2 text-xs tracking-wider text-[#A1A1A1]">
-                CLIENTS TRANSFORMED
-              </p>
-            </div>
+         <div className="mt-16 flex flex-wrap gap-10 border-t border-white/10 pt-8">
+  <div>
+    <p className="font-heading text-2xl font-bold text-[#F5F5F0]">
+      PERSONALIZED
+    </p>
+    <p className="mt-2 text-xs tracking-wider text-[#A1A1A1]">
+      TRAINING PLANS
+    </p>
+  </div>
 
-            <div>
-              <p className="font-heading text-3xl font-bold text-[#F5F5F0]">
-                10<span className="text-[#C6FF4D]">+</span>
-              </p>
-              <p className="mt-2 text-xs tracking-wider text-[#A1A1A1]">
-                YEARS EXPERIENCE
-              </p>
-            </div>
-          </div>
+  <div>
+    <p className="font-heading text-2xl font-bold text-[#F5F5F0]">
+      FLEXIBLE
+    </p>
+    <p className="mt-2 text-xs tracking-wider text-[#A1A1A1]">
+      COACHING OPTIONS
+    </p>
+  </div>
+</div>
         </div>
 
         {/* Hero Fitness Image */}

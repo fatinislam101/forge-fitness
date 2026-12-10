@@ -43,7 +43,7 @@ function Navbar() {
           className="hidden items-center justify-center gap-2 rounded-sm bg-[#C6FF4D] px-6 py-3 text-sm font-bold !text-[#101010] transition-all duration-300 hover:bg-white lg:flex"
         >
           <span className="!text-[#101010]">
-            Book Consultation
+            View Coaching Options
           </span>
           <ArrowUpRight size={17} color="#101010" />
         </a>
@@ -88,7 +88,7 @@ function Navbar() {
             className="mt-3 flex items-center justify-center gap-2 rounded-sm bg-[#C6FF4D] px-6 py-3 font-bold !text-[#101010]"
           >
             <span className="!text-[#101010]">
-              Book Consultation
+              View Coaching Options
             </span>
             <ArrowUpRight size={17} color="#101010" />
           </a>

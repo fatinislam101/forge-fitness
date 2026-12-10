@@ -7,24 +7,36 @@ const programs = [
     icon: Dumbbell,
     title: "STRENGTH & CONDITIONING",
     description:
-      "Build strength, improve endurance, and develop a powerful, balanced physique through structured training.",
-    features: ["Progressive strength training", "Performance coaching", "Mobility development"],
+      "An example program concept focused on building strength, improving endurance, and developing a balanced physique.",
+    features: [
+      "Progressive strength training",
+      "Performance coaching",
+      "Mobility development",
+    ],
   },
   {
     number: "02",
     icon: Flame,
-    title: "FAT LOSS & TRANSFORMATION",
+    title: "FAT LOSS & FITNESS",
     description:
-      "Achieve sustainable fat loss through intelligent workouts, personalized guidance, and consistent progress.",
-    features: ["Personalized workout plans", "Progress tracking", "Lifestyle guidance"],
+      "A sample coaching package demonstrating how workouts and lifestyle guidance can be presented.",
+    features: [
+      "Customized workout plans",
+      "Progress tracking",
+      "Lifestyle guidance",
+    ],
   },
   {
     number: "03",
     icon: UserRound,
     title: "PERSONAL TRAINING",
     description:
-      "Get one-to-one coaching designed around your fitness level, schedule, and individual goals.",
-    features: ["One-to-one coaching", "Custom training plans", "Expert technique guidance"],
+      "An example one-to-one training service that can be adapted to a trainer's actual coaching approach.",
+    features: [
+      "One-to-one coaching",
+      "Custom training plans",
+      "Technique guidance",
+    ],
   },
 ];
 
@@ -32,13 +44,11 @@ function Programs() {
   return (
     <section id="programs" className="section-padding bg-[#101010]">
       <div className="container">
-
-        {/* Section heading */}
         <div className="mb-16 flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
             <p className="mb-5 flex items-center gap-3 text-xs font-bold tracking-[0.3em] text-[#C6FF4D]">
               <span className="h-px w-10 bg-[#C6FF4D]" />
-              WHAT WE OFFER
+              SAMPLE PROGRAMS
             </p>
 
             <h2 className="font-heading text-4xl font-bold uppercase leading-tight text-[#F5F5F0] md:text-6xl">
@@ -49,13 +59,12 @@ function Programs() {
           </div>
 
           <p className="max-w-md text-sm leading-7 text-[#A1A1A1]">
-            No random workouts. No shortcuts. Just structured training
-            programs designed to help you perform better and achieve lasting
-            results.
+            Explore example fitness programs designed to demonstrate how a
+            gym or personal trainer can showcase services. All offerings
+            can be customized for an actual business.
           </p>
         </div>
 
-        {/* Program cards */}
         <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           {programs.map((program) => {
             const Icon = program.icon;
@@ -106,7 +115,6 @@ function Programs() {
             );
           })}
         </div>
-
       </div>
     </section>
   );

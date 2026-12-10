@@ -1,26 +1,36 @@
 
+import type { FormEvent } from "react";
 import { ArrowUpRight, MessageCircle, Mail, AtSign } from "lucide-react";
 
-function Contact() {
-  const whatsappNumber = "8801XXXXXXXXX"; // Replace with the trainer's WhatsApp number
+const WHATSAPP_NUMBER = "8801XXXXXXXXX";
 
-  const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
+function Contact() {
+  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
 
-    const formData = new FormData(event.currentTarget);
-    const name = formData.get("name");
-    const email = formData.get("email");
-    const goal = formData.get("goal");
-    const message = formData.get("message");
+    const form = event.currentTarget;
+    const formData = new FormData(form);
 
-    const whatsappMessage = `Hello! I want to book a consultation.
+    const name = String(formData.get("name") || "");
+    const email = String(formData.get("email") || "");
+    const goal = String(formData.get("goal") || "");
+    const message = String(formData.get("message") || "");
 
-Name: ${name}
-Email: ${email}
-Fitness Goal: ${goal}
-Message: ${message}`;
+    if (WHATSAPP_NUMBER.includes("X")) {
+      window.alert("Configure the trainer's WhatsApp number in Contact.tsx first.");
+      return;
+    }
 
-    const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+    const whatsappMessage = [
+      "Hello! I would like to inquire about your fitness coaching.",
+      "",
+      `Name: ${name}`,
+      `Email: ${email}`,
+      `Fitness Goal: ${goal}`,
+      `Message: ${message || "No additional message"}`,
+    ].join("\n");
+
+    const whatsappURL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappMessage)}`;
 
     window.open(whatsappURL, "_blank", "noopener,noreferrer");
   };
@@ -29,11 +39,10 @@ Message: ${message}`;
     <section id="contact" className="section-padding bg-[#171717]">
       <div className="container">
         <div className="grid gap-16 lg:grid-cols-2">
-          {/* Left content */}
           <div>
             <p className="mb-5 flex items-center gap-3 text-xs font-bold tracking-[0.3em] text-[#C6FF4D]">
               <span className="h-px w-10 bg-[#C6FF4D]" />
-              TAKE THE FIRST STEP
+              CONTACT & INQUIRIES
             </p>
 
             <h2 className="font-heading text-4xl font-bold uppercase leading-tight text-[#F5F5F0] md:text-6xl">
@@ -45,42 +54,34 @@ Message: ${message}`;
             </h2>
 
             <p className="mt-7 max-w-md text-sm leading-7 text-[#A1A1A1]">
-              Ready to build a stronger version of yourself? Tell us about
-              your goals and let's create a training plan that works for you.
+              Have questions about training? Send an inquiry using the form
+              and continue the conversation through WhatsApp.
             </p>
 
             <div className="mt-10 space-y-6">
-              <a
-                href={`https://wa.me/${whatsappNumber}`}
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center gap-4"
-              >
+              <div className="flex items-center gap-4">
                 <div className="flex h-12 w-12 items-center justify-center bg-[#C6FF4D] text-[#101010]">
                   <MessageCircle size={21} />
                 </div>
                 <div>
                   <p className="text-xs text-[#A1A1A1]">WHATSAPP</p>
                   <p className="mt-1 text-sm font-semibold text-[#F5F5F0]">
-                    Start a conversation
+                    Direct coaching inquiries
                   </p>
                 </div>
-              </a>
+              </div>
 
-              <a
-                href="mailto:hello@forgefitness.com"
-                className="flex items-center gap-4"
-              >
+              <div className="flex items-center gap-4">
                 <div className="flex h-12 w-12 items-center justify-center bg-[#C6FF4D] text-[#101010]">
                   <Mail size={21} />
                 </div>
                 <div>
                   <p className="text-xs text-[#A1A1A1]">EMAIL</p>
                   <p className="mt-1 text-sm font-semibold text-[#F5F5F0]">
-                    hello@forgefitness.com
+                    Trainer's business email
                   </p>
                 </div>
-              </a>
+              </div>
 
               <div className="flex items-center gap-4">
                 <div className="flex h-12 w-12 items-center justify-center bg-[#C6FF4D] text-[#101010]">
@@ -89,21 +90,20 @@ Message: ${message}`;
                 <div>
                   <p className="text-xs text-[#A1A1A1]">INSTAGRAM</p>
                   <p className="mt-1 text-sm font-semibold text-[#F5F5F0]">
-                    @forgefitness
+                    Trainer's Instagram profile
                   </p>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Contact form */}
           <div className="border border-white/10 bg-[#1F1F1F] p-6 md:p-10">
             <h3 className="font-heading text-2xl font-bold uppercase text-[#F5F5F0]">
-              BOOK YOUR CONSULTATION
+              SEND AN INQUIRY
             </h3>
 
             <p className="mt-3 text-sm leading-6 text-[#A1A1A1]">
-              Fill out the form and we'll get back to you.
+              Complete the form to prepare your WhatsApp message.
             </p>
 
             <form onSubmit={handleSubmit} className="mt-8 space-y-5">
@@ -143,9 +143,7 @@ Message: ${message}`;
                   defaultValue=""
                   className="w-full border border-white/10 bg-[#171717] px-4 py-4 text-sm text-[#A1A1A1] outline-none transition focus:border-[#C6FF4D]"
                 >
-                  <option value="" disabled>
-                    Select your goal
-                  </option>
+                  <option value="" disabled>Select your goal</option>
                   <option value="Build Muscle">Build Muscle</option>
                   <option value="Lose Fat">Lose Fat</option>
                   <option value="Improve Fitness">Improve Fitness</option>
@@ -169,12 +167,12 @@ Message: ${message}`;
                 type="submit"
                 className="flex w-full items-center justify-center gap-3 bg-[#C6FF4D] px-6 py-4 text-sm font-bold text-[#101010] transition hover:bg-white"
               >
-                <span style={{ color: "#101010" }}>SEND INQUIRY</span>
+                <span style={{ color: "#101010" }}>CONTINUE TO WHATSAPP</span>
                 <ArrowUpRight size={18} color="#101010" />
               </button>
 
               <p className="text-center text-xs text-[#777777]">
-                Your information will be used to respond to your inquiry.
+                Your message will open in WhatsApp. You must press Send there.
               </p>
             </form>
           </div>

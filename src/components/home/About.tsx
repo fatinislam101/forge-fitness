@@ -6,19 +6,19 @@ const benefits = [
     icon: Target,
     title: "PERSONALIZED TRAINING",
     description:
-      "Every program is designed around your goals, fitness level, and lifestyle.",
+      "Example training plans can be customized around individual goals, fitness levels, and lifestyles.",
   },
   {
     icon: Dumbbell,
-    title: "EXPERT COACHING",
+    title: "STRUCTURED COACHING",
     description:
-      "Get structured guidance, proper technique, and professional support.",
+      "Demonstrate how a trainer can present workout guidance, technique support, and coaching services.",
   },
   {
     icon: TrendingUp,
-    title: "MEASURABLE RESULTS",
+    title: "PROGRESS TRACKING",
     description:
-      "Track your progress and build sustainable habits that last.",
+      "Showcase ways to communicate fitness goals, monitor progress, and encourage sustainable habits.",
   },
 ];
 
@@ -27,12 +27,10 @@ function About() {
     <section id="about" className="section-padding bg-[#171717]">
       <div className="container">
         <div className="grid gap-16 lg:grid-cols-2">
-
-          {/* Introduction */}
           <div>
             <p className="mb-5 flex items-center gap-3 text-xs font-bold tracking-[0.3em] text-[#C6FF4D]">
               <span className="h-px w-10 bg-[#C6FF4D]" />
-              ABOUT FORGE
+              ABOUT THIS DEMO
             </p>
 
             <h2 className="font-heading text-4xl font-bold uppercase leading-tight text-[#F5F5F0] md:text-6xl">
@@ -42,28 +40,25 @@ function About() {
             </h2>
 
             <p className="mt-8 max-w-lg text-base leading-8 text-[#A1A1A1]">
-              At Forge Fitness, we believe real transformation starts with
-              discipline. Our approach combines intelligent training,
-              personalized coaching, and consistent progress to help you
-              become stronger every day.
+              Forge Fitness is a sample fitness website concept built to
+              demonstrate how a modern personal training brand can present
+              its services, coaching philosophy, and fitness programs.
             </p>
 
             <p className="mt-5 max-w-lg text-base leading-8 text-[#A1A1A1]">
-              Whether you're starting your fitness journey or pushing toward
-              your next level, we're here to help you build a stronger version
-              of yourself.
+              The content, services, and branding can be customized for an
+              actual gym, personal trainer, or online fitness coach.
             </p>
 
             <a
               href="#programs"
               className="mt-10 inline-flex items-center gap-3 text-sm font-bold text-[#C6FF4D] transition hover:text-white"
             >
-              DISCOVER OUR PROGRAMS
+              EXPLORE SAMPLE PROGRAMS
               <ArrowUpRight size={18} />
             </a>
           </div>
 
-          {/* Benefits */}
           <div className="flex flex-col justify-center gap-8">
             {benefits.map((benefit, index) => {
               const Icon = benefit.icon;
@@ -94,7 +89,6 @@ function About() {
               );
             })}
           </div>
-
         </div>
       </div>
     </section>

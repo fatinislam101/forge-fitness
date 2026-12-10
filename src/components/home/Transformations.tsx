@@ -6,7 +6,8 @@ const transformations = [
     number: "01",
     result: "12 WEEKS",
     title: "STRENGTH REDEFINED",
-    description: "A structured strength program focused on building consistency and performance.",
+    description:
+      "A sample strength program focused on building consistency, improving technique, and developing performance.",
     image:
       "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=85",
   },
@@ -14,7 +15,8 @@ const transformations = [
     number: "02",
     result: "16 WEEKS",
     title: "A STRONGER LIFESTYLE",
-    description: "Personalized coaching designed to improve fitness, confidence, and everyday energy.",
+    description:
+      "An illustrative coaching concept designed around fitness, confidence, and sustainable everyday habits.",
     image:
       "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=85",
   },
@@ -22,7 +24,8 @@ const transformations = [
     number: "03",
     result: "20 WEEKS",
     title: "BUILT THROUGH DISCIPLINE",
-    description: "Progress through consistent training, expert guidance, and sustainable habits.",
+    description:
+      "A sample training journey demonstrating how structured workouts and consistency can be presented.",
     image:
       "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=900&q=85",
   },
@@ -30,28 +33,26 @@ const transformations = [
 
 function Transformations() {
   return (
-    <section
-      id="transformations"
-      className="section-padding bg-[#171717]"
-    >
+    <section id="transformations" className="section-padding bg-[#171717]">
       <div className="container">
         <div className="mb-14 flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
             <p className="mb-5 flex items-center gap-3 text-xs font-bold tracking-[0.3em] text-[#C6FF4D]">
               <span className="h-px w-10 bg-[#C6FF4D]" />
-              REAL PROGRESS
+              SAMPLE TRAINING SHOWCASE
             </p>
 
             <h2 className="font-heading text-4xl font-bold uppercase leading-tight text-[#F5F5F0] md:text-6xl">
-              RESULTS THAT
+              PROGRAMS BUILT
               <br />
-              <span className="text-[#C6FF4D]">SPEAK.</span>
+              <span className="text-[#C6FF4D]">FOR PROGRESS.</span>
             </h2>
           </div>
 
           <p className="max-w-md text-sm leading-7 text-[#A1A1A1]">
-            Every transformation starts with a decision. Discover the
-            discipline, consistency, and coaching behind meaningful progress.
+            Explore sample training programs and fitness content.
+            These images and examples are illustrative website content,
+            not verified client transformations or results.
           </p>
         </div>
 
@@ -64,7 +65,8 @@ function Transformations() {
               <div className="relative h-[340px] overflow-hidden">
                 <img
                   src={item.image}
-                  alt="Fitness training"
+                  alt="Illustrative fitness training photograph"
+                  loading="lazy"
                   className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
                 />
 
@@ -76,9 +78,15 @@ function Transformations() {
               </div>
 
               <div className="p-7">
-                <p className="text-xs tracking-[0.2em] text-[#C6FF4D]">
-                  / {item.number}
-                </p>
+                <div className="flex items-center justify-between">
+                  <p className="text-xs tracking-[0.2em] text-[#C6FF4D]">
+                    / {item.number}
+                  </p>
+
+                  <span className="bg-[#C6FF4D] px-3 py-1 text-[10px] font-bold tracking-wider text-[#101010]">
+                    SAMPLE CONCEPT
+                  </span>
+                </div>
 
                 <h3 className="mt-4 font-heading text-xl font-bold text-[#F5F5F0]">
                   {item.title}
@@ -97,6 +105,7 @@ function Transformations() {
             <h3 className="font-heading text-2xl font-bold text-[#F5F5F0]">
               YOUR TRANSFORMATION STARTS HERE.
             </h3>
+
             <p className="mt-2 text-sm text-[#A1A1A1]">
               Take the first step toward your strongest self.
             </p>

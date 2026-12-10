@@ -49,11 +49,10 @@ function Pricing() {
   return (
     <section id="pricing" className="section-padding bg-[#101010]">
       <div className="container">
-        {/* Heading */}
         <div className="mb-16 text-center">
           <p className="mb-5 flex items-center justify-center gap-3 text-xs font-bold tracking-[0.3em] text-[#C6FF4D]">
             <span className="h-px w-10 bg-[#C6FF4D]" />
-            INVEST IN YOURSELF
+            SAMPLE COACHING PACKAGES
             <span className="h-px w-10 bg-[#C6FF4D]" />
           </p>
 
@@ -64,12 +63,22 @@ function Pricing() {
           </h2>
 
           <p className="mx-auto mt-6 max-w-xl text-sm leading-7 text-[#A1A1A1]">
-            Find the coaching package that matches your goals.
-            Every plan is designed to move you forward.
+            Explore example coaching packages designed to demonstrate
+            different service levels. Packages and prices can be customized
+            to match an actual trainer or gym.
           </p>
         </div>
 
-        {/* Pricing cards */}
+        <div className="mb-8 border border-[#C6FF4D]/30 bg-[#1F1F1F] p-5 text-center">
+          <p className="text-sm font-bold tracking-wider text-[#C6FF4D]">
+            DEMONSTRATION PRICING
+          </p>
+          <p className="mt-2 text-xs leading-6 text-[#A1A1A1]">
+            All prices below are fictional USD examples for this website
+            template. They are not verified service rates or active offers.
+          </p>
+        </div>
+
         <div className="grid gap-6 lg:grid-cols-3">
           {plans.map((plan) => (
             <article
@@ -105,7 +114,7 @@ function Pricing() {
                 </div>
 
                 <p className="mt-2 text-xs text-[#777777]">
-                  Demo pricing — customize before launch.
+                  Example price · USD
                 </p>
               </div>
 
@@ -131,13 +140,18 @@ function Pricing() {
                 href="#contact"
                 className={`mt-10 flex items-center justify-between px-6 py-4 text-sm font-bold transition ${
                   plan.featured
-                    ? "bg-[#C6FF4D] !text-black hover:bg-white"
+                    ? "bg-[#C6FF4D] !text-[#101010] hover:bg-white"
                     : "border border-white/20 text-[#F5F5F0] hover:border-[#C6FF4D] hover:text-[#C6FF4D]"
                 }`}
               >
-                <span className={plan.featured ? "text-black" : ""}>
-  GET STARTED
-</span>
+                <span
+                  style={{
+                    color: plan.featured ? "#101010" : "#F5F5F0",
+                  }}
+                >
+                  GET STARTED
+                </span>
+
                 <ArrowUpRight
                   size={18}
                   color={plan.featured ? "#101010" : "currentColor"}
