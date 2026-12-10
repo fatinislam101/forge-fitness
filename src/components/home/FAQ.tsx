@@ -57,7 +57,7 @@ function FAQ() {
 
             <a
               href="#contact"
-              className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-[#C6FF4D] transition hover:gap-4"
+              className="mt-8 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-[#C6FF4D] transition hover:gap-4"
             >
               SEND AN INQUIRY <span>↗</span>
             </a>
@@ -75,7 +75,7 @@ function FAQ() {
                       setActiveIndex(isOpen ? null : index)
                     }
                     aria-expanded={isOpen}
-                    className="flex w-full items-center justify-between gap-5 py-6 text-left"
+                    className="flex min-h-14 w-full items-center justify-between gap-5 py-7 text-left"
                   >
                     <span className="text-sm font-semibold text-[#F5F5F0] md:text-base">
                       {faq.question}

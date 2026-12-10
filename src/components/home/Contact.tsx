@@ -108,10 +108,14 @@ function Contact() {
 
             <form onSubmit={handleSubmit} className="mt-8 space-y-5">
               <div>
-                <label className="mb-2 block text-xs font-semibold text-[#F5F5F0]">
+                <label
+                  htmlFor="name"
+                  className="mb-2 block text-xs font-semibold text-[#F5F5F0]"
+                >
                   YOUR NAME
                 </label>
                 <input
+                  id="name"
                   required
                   name="name"
                   type="text"
@@ -121,10 +125,14 @@ function Contact() {
               </div>
 
               <div>
-                <label className="mb-2 block text-xs font-semibold text-[#F5F5F0]">
+                <label
+                  htmlFor="email"
+                  className="mb-2 block text-xs font-semibold text-[#F5F5F0]"
+                >
                   EMAIL ADDRESS
                 </label>
                 <input
+                  id="email"
                   required
                   name="email"
                   type="email"
@@ -134,10 +142,14 @@ function Contact() {
               </div>
 
               <div>
-                <label className="mb-2 block text-xs font-semibold text-[#F5F5F0]">
+                <label
+                  htmlFor="goal"
+                  className="mb-2 block text-xs font-semibold text-[#F5F5F0]"
+                >
                   YOUR FITNESS GOAL
                 </label>
                 <select
+                  id="goal"
                   required
                   name="goal"
                   defaultValue=""
@@ -152,10 +164,14 @@ function Contact() {
               </div>
 
               <div>
-                <label className="mb-2 block text-xs font-semibold text-[#F5F5F0]">
+                <label
+                  htmlFor="message"
+                  className="mb-2 block text-xs font-semibold text-[#F5F5F0]"
+                >
                   MESSAGE
                 </label>
                 <textarea
+                  id="message"
                   name="message"
                   rows={4}
                   placeholder="Tell us about your goals..."
@@ -171,7 +187,7 @@ function Contact() {
                 <ArrowUpRight size={18} color="#101010" />
               </button>
 
-              <p className="text-center text-xs text-[#777777]">
+              <p className="text-center text-xs text-[#A1A1A1]">
                 Your message will open in WhatsApp. You must press Send there.
               </p>
             </form>

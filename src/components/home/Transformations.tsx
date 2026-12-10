@@ -63,12 +63,17 @@ function Transformations() {
               className="group overflow-hidden border border-white/10 bg-[#101010]"
             >
               <div className="relative h-[340px] overflow-hidden">
-                <img
-                  src={item.image}
-                  alt="Illustrative fitness training photograph"
-                  loading="lazy"
-                  className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
-                />
+                
+<img
+  src={item.image}
+  alt={`${item.title} - illustrative fitness training photograph`}
+  width="900"
+  height="1200"
+  loading="lazy"
+  decoding="async"
+  className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+/>
+
 
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
 

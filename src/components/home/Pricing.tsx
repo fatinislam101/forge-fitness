@@ -113,7 +113,7 @@ function Pricing() {
                   </span>
                 </div>
 
-                <p className="mt-2 text-xs text-[#777777]">
+                <p className="mt-2 text-xs text-[#A1A1A1]">
                   Example price · USD
                 </p>
               </div>

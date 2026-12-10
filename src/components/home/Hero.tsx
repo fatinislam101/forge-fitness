@@ -73,11 +73,18 @@ function Hero() {
 
         {/* Hero Fitness Image */}
 <div className="relative min-h-[400px] w-full overflow-hidden lg:min-h-[560px]">
-  <img
-    src="https://images.unsplash.com/photo-1625151936268-e1ffba534f20?auto=format&fit=crop&w=1200&q=85"
-    alt="Athlete training in a dark gym"
-    className="absolute inset-0 h-full w-full object-cover object-center brightness-75 contrast-110"
-  />
+   
+<img
+  src="https://images.unsplash.com/photo-1625151936268-e1ffba534f20?auto=format&fit=crop&w=1200&q=85"
+  alt="Athlete training in a dark gym"
+  width="1200"
+  height="1600"
+  loading="eager"
+  fetchPriority="high"
+  decoding="async"
+  className="absolute inset-0 h-full w-full object-cover object-center brightness-75 contrast-110"
+/>
+
 
   <div className="absolute inset-0 bg-gradient-to-t from-[#101010] via-[#101010]/20 to-black/40" />
 
